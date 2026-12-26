@@ -1,3 +1,13 @@
+> [!WARNING]
+> **Archived project, no longer maintained.** The original dependencies have known security vulnerabilities. Do not deploy it as is.
+>
+> In each project folder:
+>
+> - `package.json`: every library raised to its latest version (2026-12-26). **Not installed or tested**; the code may need migration before it runs on these versions.
+> - Files named `*.old-security-bugs.*`: the original package and lock files the code was written for, **with known security bugs**.
+>
+> To run the original version locally, rename the old files back to their original names, then install from the lock file if there is one.
+
 # FitCounter
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.0.8.
